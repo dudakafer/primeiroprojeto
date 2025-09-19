@@ -1,32 +1,37 @@
-.header {
-    height: 100px;
-    background-color: aqua;
+.header{
+    height: 80px;
+    background-color: #a4d9f8;
     padding: 10px;
 }
 
-.ulMenu {
+.ulMenu{
     display: flex;
     justify-content: center;
-    gap: 20px;
+    gap: 15px;
     font-size: 22px;
 }
 
 .ulSubMenu {
     font-size: 18px;
     padding-left: 10px;
-    max-width: 0;
+    max-height: 0;
     overflow: hidden;
 }
 
-.liMenu:hover .ulSubmenu {
+.liMenu:hover .ulSubMenu {
     max-height: 100vh;
 }
 
-.liMenu,
-.liSubMenu {
+.liMenu, .liSubMenu {
     list-style-type: none;
 }
 
 .link:hover {
-    color: darkgray;
+    color: rgb(236, 203, 255);
+}
+
+@media (max-width:601px) {
+    .headerMobile{
+        display: none;
+    }
 }

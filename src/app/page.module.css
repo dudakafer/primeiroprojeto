@@ -1,8 +1,21 @@
 .h1 {
-  color: #421212;
+  color: rgba(230, 194, 34, 0.993);
 }
 
-.p {
-  color: rgb(158, 158, 255);
-  font: 5rem sans-serif;
+.paragrafo {
+  color: rgb(247, 126, 27);
+  font-size: 4rem;
+}
+
+.box {
+  width: 300px;
+  height: 300px;
+  border: 2px solid black;
+}
+.colorido {
+  background-color: rgb(255, 255, 255);
+}
+
+.cinza {
+  background-color: rgb(0, 0, 0);
 }
